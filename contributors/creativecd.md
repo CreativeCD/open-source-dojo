@@ -1,1 +1,3 @@
-I'm a 2nd year student and i love skating and swimming and learning new things and exploring stuff......😁
+# Charan Durga
+
+Second-year student at NST. I like coding and open source.
